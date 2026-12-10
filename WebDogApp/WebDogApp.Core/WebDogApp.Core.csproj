@@ -9,6 +9,7 @@
     <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="8.0.31" />
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.31" />
     <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.31" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="8.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.31" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.31" />
   </ItemGroup>	<ItemGroup>
@@ -17,7 +18,7 @@
 		<PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.31" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.31" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.31" />
-	
+	  </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\WebDogApp.Infrastructure\WebDogApp.Infrastructure.csproj" />
   </ItemGroup>

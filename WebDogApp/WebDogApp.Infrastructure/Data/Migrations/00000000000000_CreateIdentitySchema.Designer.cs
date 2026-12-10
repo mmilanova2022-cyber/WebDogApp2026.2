@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using WebDogApp.Data;
+using WebDogApp.Infrastructure.Data;
 
 namespace WebDogApp.Data.Migrations
 {
