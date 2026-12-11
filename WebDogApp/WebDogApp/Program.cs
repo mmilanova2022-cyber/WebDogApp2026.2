@@ -34,6 +34,9 @@ namespace WebDogApp
 .AddEntityFrameworkStores<ApplicationDbContext>();
             builder.Services.AddControllersWithViews();
 
+            builder.Services.AddTransient<IBreedService, BreedService>();
+            builder.Services.AddTransient<IDogService, DogService>();
+
             IServiceCollection serviceCollection = builder.Services.AddTransient<IBreedService, BreedService>();
 
             var app = builder.Build();
